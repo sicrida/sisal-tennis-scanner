@@ -44,4 +44,4 @@ jobs:
         run: python -m pip install -r "requirements[1].txt"
 
       - name: Run scanner once
-        run: python main.py
+        run: python "main[1].py"
